@@ -1,1 +1,1 @@
-lowkey this is a site i made for educational stuff it has games, movies and tv,a soundboard, and the ruffle flash player all in one html you can download
+no actual games or assets hosted here 
